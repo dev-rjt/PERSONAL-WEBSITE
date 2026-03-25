@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+     <header class="header-content">
+        <h2 class="logo-text">
+            <a href="home.html">Rajat Gupta</a>
+        </h2>
+
+        <nav class="nav">
+            <a href="home.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+        </nav>
+
+        <a href="contact.html" class="contact-button">
+            Contact Me 
+        </a>
+
+        <div class="theme-toggle">
+            <img src="images/moon.png" id="themeIcon" alt="theme toggle">
+        </div>
+    </header>
+
+    <div class="main">
+        <div class="main-heading">
+            <span>MY PROJECTS</span>
+        </div>
+
+        <div class="cards-box">
+
+            <a href="https://github.com/dev-rjt/C-UNPLUGGED" class="card">
+                <img src="images/spotify.png" alt="Music Player">
+                <h3>C-Unplugged – CLI Music Manager in C</h3>
+                <p>
+                    A command-line music application that lets users manage songs, albums, and playlists with full control through a structured CLI. It supports persistent storage using text files for songs, albums, and command history, while the playlist works as a looped queue during runtime. I built this to deepen my understanding of file handling, data structures, and modular programming in C.
+                    <br><br>
+                    I chose simple text-based storage for persistence, which made the system easy to implement but less efficient for scaling.
+                    <br><br>
+                    If I revisit this project, I would improve data handling with better structures or databases and enhance the user experience with a more interactive or graphical interface.
+                </p>
+            </a>
+
+            <a href="https://github.com/dev-rjt/TWIXT2"  class="card">
+                <img src="images/twixt.png" alt="Project 2">
+                <h3>Twixt – CLI Game in C</h3>
+                <p>
+                    A command-line implementation of the Twixt board game where players connect opposite sides by placing pins. The system automatically creates valid links using knight-move rules and prevents crossings, while checking for a winner after each move. I built this to strengthen my understanding of C, modular design, and game logic.
+                    <br>
+                    <br>
+                    I used recursion for win detection to keep the logic simple, though it’s not the most efficient approach. 
+                    <br>
+                    <br>
+
+                    If I revisit it, I would optimize the algorithm and add a graphical interface for a better user experience.
+                </p>
+            </a>
+
+            <a href="https://github.com/dev-rjt/PERSONAL-WEBSITE"  class="card">
+                <img src="images/project3.png" alt="Project 3">
+                <h3>Personal Portfolio Website  </h3>
+                <p>
+                   A fully responsive personal website built using HTML, CSS, and vanilla JavaScript, featuring multiple pages like Home, About, Projects, and Contact. It includes interactive components such as a project showcase, timeline, theme switching, and client-side form validation. I built this to better understand core web development concepts without relying on frameworks and to create a site that genuinely represents me.
+                   <br>
+                    <br>
+                    I chose to avoid libraries and use only vanilla technologies, which improved my fundamentals but required more effort for features like state management and animations. <br><br>If I revisit this project, I would refine the design system, improve accessibility, and enhance interactivity while keeping the code clean and maintainable.
+                </p>
+            </a>
+
+
+        </div>
+        
+    </div>
+
+    <footer class="footer">
+        <nav class="fnav">
+            <a href="home.html" class="fnav-link">Home</a>
+            <a href="about.html" class="fnav-link">About</a>
+            <a href="projects.html" class="fnav-link">Projects</a>
+            <a href="contact.html" class="fnav-link">Contact</a>
+        </nav>
+    </footer>
+
+    <script src="about.js"></script>
+</body>
+</html>
